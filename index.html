@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="./style.css">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="header">
+        <h1>Employee Management System</h1>
+    </div>
+    
+    <h3>Please enter the Employee Details Here</h3>
+    <div class="container1">
+        <form action="" id="form">
+        <input type="Number" name="id" placeholder="Employee ID" id = "eid" required> <br>
+        <input type="text" name="name" placeholder="Employee Name" id="ename" required> <br>
+        <input type="text" name="role" placeholder="Role" id="erole" required> <br>
+        <input type="text" name="dept" placeholder="Department" id="edept" required><br>
+        <input type="number" name="Salary" placeholder="Salary" id="esal" required>
+            
+        <button id="enter">Add</button>
+        <button id="clear" onclick="clearData()">Clear</button>
+    </form>
+    </div>
+    <br><br><br><br><br>
+
+    <div class="container2">
+        <table border="1" class="etable">
+    <thead>
+      <tr id="tr">
+        <th id="id">ID</th>
+        <th id="name">Name</th>
+        <th>Role</th>
+        <th>Department</th>
+        <th>Salary</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="empTable"></tbody>
+  </table>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
