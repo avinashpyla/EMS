@@ -47,6 +47,7 @@ enter.addEventListener("click", (e)=>{
         update.textContent = "update";
 
         del.style.backgroundColor="#ef4444";
+        update.style.backgroundColor="#22c55e";
 
         tb.appendChild(update);
         tb.appendChild(del);
